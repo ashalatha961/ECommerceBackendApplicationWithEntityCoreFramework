@@ -1,0 +1,6 @@
+@Ecommerce_application_With_ENtity_Framework_HostAddress = http://localhost:5169
+
+GET {{Ecommerce_application_With_ENtity_Framework_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
